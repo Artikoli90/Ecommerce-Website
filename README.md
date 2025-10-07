@@ -37,5 +37,5 @@ client/
 └── README.md
 
 Developed with ❤️ 
-by **Sneha Pandey**
+by **Arti**
 
